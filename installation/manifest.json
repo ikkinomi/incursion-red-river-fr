@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "translation_version": "0.3.0-beta",
-  "game_version": "1.4.0.4",
-  "steam_build": "26761568",
+  "translation_version": "0.3.1-beta",
+  "game_version": "1.4.0.5",
+  "steam_build": "27091646",
   "json_files": {
     "fr_001.json": "ce36bbac9a7b8ed33da2fd8f7a6cababc3d79533ced0d964ae4819bc2cd33bbd",
     "fr_002.json": "65c860befe2673e47e7adebc02d6a0bd3c032821ea287b46d1ae99191797b291",
@@ -39,7 +39,8 @@
     "fr_033.json": "775a52d2d10095d214cdbd4f81c3ef14c36676669205f716498eda8a6859efff",
     "fr_034.json": "b4d3219f0fd8ca4d0b536bd3f4976918e2d879cdb32b057272b8663ca22bdcc7",
     "fr_extra.json": "70413558eb6602ba8d4a073569b851584f6a3ee17bcd6e6cc65564d22b8751bf",
-    "fr_update_019.json": "4a1b3a06a7a67fc0fc888dff7400d9e4993754580eac1552c0bcacf58177ad59"
+    "fr_update_019.json": "4a1b3a06a7a67fc0fc888dff7400d9e4993754580eac1552c0bcacf58177ad59",
+    "fr_037.json": "8ce716c9030c894ea19d6b3fafa80f6f8ca84f07b46d43d16bf331247771b7dd"
   },
   "market_sha256": "1dbff3690df1aed4fd603e7096b9c7d9968d3707b00bc69c8da02eb009cd065c"
 }

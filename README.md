@@ -12,19 +12,19 @@ Les deux compléments sont indépendants et disposent chacun de leur télécharg
 
 ## Mise à jour du patch majeure
 
-**Version 0.3.0 bêta — 24 novembre 2026.** Pour **Incursion Red River 1.4.0.4**, build Steam **26761568**.
+**Version FR 0.3.1 bêta — 2 décembre 2026.** Pour **Incursion Red River 1.4.0.5**, build Steam **27091646**.
 
-La 0.3.0 ajoute les assistants Windows autonomes : Python n’est plus à installer pour utiliser leurs fenêtres. Le mode manuel reste disponible dans le même ZIP. Le complément du marché reste identique à la 0.2.1 ; 35 entrées de la traduction JSON ont été relues et raccourcies (22 libellés), sans modifier les noms du jeu, des cartes, des marques et des modèles.
+La 0.3.1 couvre les nouveaux libellés du menu principal et du TactiNav. J’ai comparé les 6 798 chaînes du catalogue anglais, les ressources de texte modifiées et les fichiers d’origine remplacés par le complément du marché. J’ai vérifié l’installation sur le build 27091646, jeu fermé. L’affichage en jeu reste à tester.
 
 **J’ai vérifié les exécutables et les contrôles sur des copies. Les textes et le préréglage complet ont déjà été testés en jeu ; les nouveaux libellés et les modes AZERTY partiels restent à essayer en partie.** Les vérifications automatiques ne garantissent pas tous les écrans ou toutes les configurations. Les captures montrent uniquement des dossiers de démonstration, sans nom Windows ni chemin personnel.
 
-[Télécharger la 0.3.0 bêta](https://github.com/ikkinomi/incursion-red-river-fr/releases/download/v0.3.0-beta/Incursion_Red_River_FR_1.4.0.4_v0.3.0-beta.zip) · [Voir la publication](https://github.com/ikkinomi/incursion-red-river-fr/releases/tag/v0.3.0-beta) · [Signaler un bug ou une erreur de traduction](https://github.com/ikkinomi/incursion-red-river-fr/issues/new?template=correction.md)
+[Télécharger la 0.3.1 bêta](https://github.com/ikkinomi/incursion-red-river-fr/releases/download/v0.3.1-beta/Incursion_Red_River_FR_1.4.0.5_v0.3.1-beta.zip) · [Voir la publication](https://github.com/ikkinomi/incursion-red-river-fr/releases/tag/v0.3.1-beta) · [Signaler un bug ou une erreur de traduction](https://github.com/ikkinomi/incursion-red-river-fr/issues/new?template=correction.md)
 
 ## Deux téléchargements indépendants
 
 | Téléchargement | Utilité |
 |---|---|
-| [Traduction FR 0.3.0 bêta](https://github.com/ikkinomi/incursion-red-river-fr/releases/tag/v0.3.0-beta) | Textes français et complément facultatif du marché |
+| [Traduction FR 0.3.1 bêta](https://github.com/ikkinomi/incursion-red-river-fr/releases/tag/v0.3.1-beta) | Textes français et complément facultatif du marché |
 | [Préréglage AZERTY 0.3.0 bêta](https://github.com/ikkinomi/incursion-red-river-fr/releases/tag/azerty-v0.3.0-beta) | Commandes françaises et rangée numérique, en gardant Windows en français |
 
 L’AZERTY n’est pas inclus dans l’archive FR. Il ne nécessite pas la traduction. [Fonctionnement, sauvegarde et installation AZERTY](azerty/README.md).
@@ -73,7 +73,7 @@ Si vous avez encore **`pakchunk99-French_P.pak`**, renommez uniquement ce fichie
 
 #### 2. Installer la traduction JSON
 
-1. Téléchargez et extrayez le ZIP de la 0.3.0.
+1. Téléchargez et extrayez le ZIP de la 0.3.1.
 2. Ouvrez l’Explorateur de fichiers, collez **`%LOCALAPPDATA%\Test_C\Saved\Translations`** dans sa barre d’adresse, puis validez.
 3. Si un dossier `fr` existe déjà, faites-en une copie de sauvegarde **en dehors de `Translations`**.
 4. Copiez le dossier **`fr`** de l’archive dans `Translations`. Si Windows le demande, remplacez les fichiers du patch précédent.

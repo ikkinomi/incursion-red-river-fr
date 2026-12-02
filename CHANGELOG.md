@@ -1,5 +1,10 @@
 # FR 0.3.0 bêta — assistant autonome et textes courts
 
+## 0.3.1 bêta — 2 décembre 2026
+
+- Prise en charge du build Steam 27091646.
+- Nouveaux libellés du TactiNav et du menu principal.
+
 Pour Incursion Red River 1.4.0.4 / build Steam 26761568.
 
 - Assistant Windows x64 : ouvrir INSTALLER-FR.exe après extraction complète, sans Python à installer.

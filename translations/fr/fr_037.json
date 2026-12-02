@@ -1,0 +1,22 @@
+{
+  "texts": [
+    {
+      "ns": "W_GCPS_UI",
+      "key": "CustomSatDataUnloaded",
+      "source": "CUSTOM SAT DATA : UNLOADED",
+      "text": "DONNÉES SAT. PERSO : OFF"
+    },
+    {
+      "ns": "W_GCPS_UI",
+      "key": "SpeedPlaceholderMph",
+      "source": "--- MPH",
+      "text": "--- MPH"
+    },
+    {
+      "ns": "WB_MainMenu",
+      "key": "Credits",
+      "source": "Credits",
+      "text": "Crédits"
+    }
+  ]
+}

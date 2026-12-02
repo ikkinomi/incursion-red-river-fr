@@ -7,7 +7,7 @@ from installation import fr_manager as manager
 
 def launch(args):
     root = tk.Tk()
-    root.title('Incursion Red River — Assistant traduction FR 0.3.0 bêta')
+    root.title('Incursion Red River — Assistant traduction FR 0.3.1 bêta')
     root.geometry('1120x800')
     root.minsize(780, 650)
     frame = ttk.Frame(root, padding=18)

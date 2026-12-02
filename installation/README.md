@@ -1,4 +1,4 @@
-# Assistant FR 0.3.0 bêta
+# Assistant FR 0.3.1 bêta
 
 **Depuis la version 0.3.0, il n’y a plus besoin d’installer Python.** Ouvrez `INSTALLER-FR.exe` pour la traduction ou `AZERTY.exe` pour les commandes, après avoir extrait tous les fichiers du ZIP correspondant. L’environnement nécessaire est intégré aux assistants. L’installation manuelle reste également possible sans Python. **Seuls les scripts `.py` facultatifs nécessitent une installation séparée de Python.**
 
